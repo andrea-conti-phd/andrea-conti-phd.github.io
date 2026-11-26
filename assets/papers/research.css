@@ -1,0 +1,19 @@
+.research-guide { display: flex; align-items: center; flex-wrap: wrap; gap: 5px 24px; padding: 0 0 21px; }
+.research-guide a, .research-copy .text-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); font: 500 .93rem/1.4 var(--sans); text-decoration-color: #70818d; }
+.research-guide a:hover, .research-copy .text-link:hover { color: var(--green); }
+.research-heading { border-top: 1px solid var(--line); padding: clamp(26px,4vw,46px) 0 0; font-size: clamp(2.3rem,4vw,3.8rem); line-height: 1.1; letter-spacing: -.025em; scroll-margin-top: 22px; }
+.research-entry { display: grid; grid-template-columns: minmax(0,1.36fr) minmax(0,.91fr); gap: clamp(32px,6vw,85px); align-items: center; padding: clamp(32px,4.4vw,63px) 0; scroll-margin-top: 20px; }
+.research-entry + .research-entry { border-top: 1px solid var(--line); }
+.research-copy h3 { font-size: clamp(2.05rem,3.35vw,3.35rem); line-height: 1.05; letter-spacing: -.024em; overflow-wrap: break-word; }
+.research-copy p + h3, .research-copy h3 + p, .research-copy p + p { margin-top: 12px; }
+.research-copy p { max-width: 65ch; font-size: clamp(1rem,1.15vw,1.15rem); }
+.research-copy .text-link + .text-link { margin-left: 18px; }
+.research-figure { width: 100%; max-width: 500px; margin: 0; }
+.research-figure img { display: block; width: 100%; height: auto; }
+.research-figure figcaption, .research-note { display: block; color: var(--muted); font-size: .9rem; line-height: 1.5; }
+.research-figure figcaption { padding-top: 11px; border-top: 1px solid var(--line); }
+.research-note { padding: 0 0 24px; }
+@media (max-width: 760px) {
+  .research-entry { grid-template-columns: minmax(0,1fr); gap: 18px; }
+  .research-guide { gap: 0 17px; padding-bottom: 17px; }
+}

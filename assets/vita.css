@@ -1,0 +1,14 @@
+.vita-section { padding: clamp(27px,4vw,60px) 0 clamp(36px,5vw,75px); border-top: 1px solid var(--line); }
+.vita-section > h2 { margin-bottom: clamp(18px,2.8vw,34px); font-size: clamp(2.35rem,4vw,3.7rem); line-height: 1.04; letter-spacing: -.025em; }
+.vita-section > p { max-width: 67ch; margin-top: 12px; }
+.vita-list { max-width: 1000px; }
+.vita-entry { position: relative; padding: 19px 0 25px clamp(126px,14vw,204px); border-top: 1px solid var(--line); }
+.vita-entry h3 { font-size: clamp(1.85rem,2.8vw,2.65rem); line-height: 1.1; letter-spacing: -.015em; }
+.vita-entry p { max-width: 70ch; margin-top: 10px; }
+.vita-entry > p:first-child { margin: 0; }
+.vita-date { position: absolute; top: 25px; left: 0; color: var(--muted); font: 400 .90rem/1.25 var(--mono); }
+.vita-place { color: var(--tone); font-size: .94rem; }
+@media (max-width: 620px) {
+  .vita-entry { padding: 19px 0 22px; }
+  .vita-date { display: block; position: static; margin-bottom: 9px; }
+}

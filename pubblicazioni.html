@@ -1,0 +1,92 @@
+<html lang="en"><head>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/tabby.min.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-html-640605f58ae58ee79329c070719e555b.min.css" rel="stylesheet" append-hash="true" data-mode="light">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-17888a1159294d3eb470f19f6f52f5a5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090e17">
+  <meta name="description" content="Research by Andrea Conti and Giacomo Morelli on Bayesian models of credit default and transfer learning in illiquid options markets.">
+  <meta property="og:title" content="Publications and working papers · Andrea Conti">
+  <meta property="og:description" content="Research by Andrea Conti and Giacomo Morelli on Bayesian models of credit default and transfer learning in illiquid options markets.">
+  <meta property="og:type" content="website">
+  <title>Publications and working papers · Andrea Conti</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="assets/site.css">
+  
+  <link rel="stylesheet" href="assets/papers/research.css">
+  
+  
+  <script defer="" src="assets/site.js"></script>
+</head>
+<body class="reading-page">
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="masthead">
+    <div class="nav-line">
+      <a class="brand" href="index.html" aria-label="Andrea Conti, home">
+        <svg width="28" height="28" viewbox="0 0 36 32" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 24c5-1 7-8 10-8s4 4 7 1 5-11 14-14"></path><path d="M2 24c5-1 7-7 11-6s6 4 9 1 7-6 11-6"></path><path d="M2 24c5-1 8-4 12-3s7 6 11 5 5-3 8-2"></path>
+        </svg>
+        <span>Andrea Conti</span>
+      </a>
+      
+      <details class="site-menu">
+        <summary>Menu <span class="menu-glyph" aria-hidden="true"></span></summary>
+        <nav aria-label="Site navigation">
+          <a href="index.html">Home</a>
+          <a href="esperienza-professionale.html">Professional experience</a>
+          <a href="formazione.html">Education</a>
+          <a href="pubblicazioni.html" aria-current="page">Publications and working papers</a>
+          <div class="menu-more">
+            <a href="mailto:andrea.conti@uniroma1.it">Contact</a>
+          </div>
+        </nav>
+      </details>
+    </div>
+  </header>
+  <main id="content" tabindex="-1" class="wrap"><header class="page-intro quarto-title-block tone-green">
+<h1 id="publications-and-working-papers">Publications and working papers</h1>
+<p>How uncertain is a borrower’s estimated probability of default? What can a handful of option quotes tell us about future prices? These papers approach the two questions through Bayesian inference and transfer learning.</p>
+</header>
+<nav aria-label="On this page" class="research-guide">
+  <a href="#articoli">Journal article</a>
+  <a href="#working-paper">Working paper</a>
+  <a href="downloads/pubblicazioni.bib" download="">Download citations (BibTeX)</a>
+</nav>
+<h2 class="research-heading" id="articoli">Journal article</h2>
+<div id="langevin" class="research-entry tone-orange">
+<div class="research-copy">
+<p><span class="kicker"><em>Quantitative Finance</em> · 2025 · Vol. 25, no. 8, pp.&nbsp;1333–1341</span></p>
+<h3 id="bayesian-probability-of-default-models-with-langevin-dynamics">Bayesian Probability of Default Models with Langevin Dynamics</h3>
+<p><span class="byline">Andrea Conti and Giacomo Morelli</span></p>
+<p>A lender might assign a borrower a 5% chance of default. How precisely can the model estimate that number? We fit a Bayesian logistic regression and a Bayesian neural network. Both use stochastic gradient Langevin dynamics to draw plausible model parameters from their posterior distribution. Each draw gives a default probability for the same borrower.</p>
+<p>We compare the models and different forms of regularization across four retail lending datasets. For individual loans, we use SHAP values to show how each borrower characteristic contributes to the model’s prediction.</p>
+<p><a href="https://doi.org/10.1080/14697688.2025.2532025" class="text-link">Read the journal article</a></p>
+</div>
+<figure class="research-figure"><img src="assets/papers/langevin.svg" width="460" height="228" alt="A sampling path crosses nested contours and spends most of its time near their centre."><figcaption>In this illustration, each step gives a possible pair of model parameters. Each contour connects pairs with the same posterior density.</figcaption></figure>
+</div>
+<h2 class="research-heading" id="working-paper">Working paper</h2>
+<div id="transfer" class="research-entry tone-blue">
+<div class="research-copy">
+<p><span class="kicker">Options markets · Revised February 2026 · SSRN 5902482</span></p>
+<h3 id="transfer-learning-illiquidity">Transfer Learning (Il)Liquidity</h3>
+<p><span class="byline">Andrea Conti and Giacomo Morelli</span></p>
+<p>Option prices across a range of strikes reveal how the market prices different outcomes for the underlying asset. When only a few strikes are quoted, that distribution is hard to recover. We train a Deep Log-Sum-Exp neural network on a liquid options market, then adapt it to the few quotes available in an illiquid market.</p>
+<p>We study the estimator’s consistency and test it in Monte Carlo simulations and on S&amp;P 500 index options. One experiment reduces the available quotes to just three.</p>
+<p><a href="https://arxiv.org/abs/2512.11731" class="text-link">Read the arXiv preprint</a> <a href="https://ssrn.com/abstract=5902482" class="text-link">View on SSRN</a></p>
+</div>
+<figure class="research-figure"><img src="assets/papers/opzioni.svg" width="460" height="228" loading="lazy" alt="Two density curves sit above rows of quoted strikes. The liquid market has nine strike markers and the illiquid market has three."><figcaption>The curves illustrate the risk-neutral densities implied by option prices. The three dots on the right mark the only strikes available to adapt the model in this example.</figcaption></figure>
+</div>
+</main>
+  <footer class="page-footer"><div class="wrap footer-line">
+    <a class="footer-name" href="index.html">Andrea Conti</a>
+    <a href="mailto:andrea.conti@uniroma1.it">andrea.conti@uniroma1.it</a>
+  </div></footer>
+
+
+</body></html>
